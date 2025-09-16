@@ -7,8 +7,6 @@
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
-          "inlineTemplate": true,
-          "inlineStyle": true,
           "style": "scss"
         }
       },
@@ -89,5 +87,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "8c649450-a4ce-4a66-be87-d9c30fd52f3b"
   }
 }
